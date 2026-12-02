@@ -145,7 +145,9 @@ flowchart TD
 
 
 ETHICAL CONSIDERATIONS
+
 Medical Symptom Triage & Risk Predictor – Group 7
+
 The Medical Symptom Triage & Risk Predictor involves health-related information, so ethical considerations must be prioritized throughout its development.
 
 1. Patient Safety
