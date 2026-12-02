@@ -109,37 +109,39 @@ The system will demonstrate basic AI applications in healthcare while highlighti
 
         
 
+```mermaid
 flowchart TD
-    A([START]) --> B[PATIENT INFORMATION]
-    B --> C[INPUT SYMPTOMS AND VITAL SIGNS]
-    C --> D[DATA PROCESSING]
+    A([START]) --> B["PATIENT INFORMATION"]
+    B --> C["INPUT SYMPTOMS AND VITAL SIGNS"]
+    C --> D["DATA PROCESSING"]
     D --> E
 
     subgraph H["HYBRID AI SYSTEM"]
         direction TB
         E["1. Tabular Classification"]
-        F["2. Rule-Based Expert System"]
-        E ~~~ F
+        E --> F["2. Rule-Based Expert System"]
     end
 
-    H --> G[RISK EVALUATION]
-    G --> I[TRIAGE CLASSIFICATION]
+    F --> G["RISK EVALUATION"]
+    G --> I["TRIAGE CLASSIFICATION"]
 
-    I --> J[GREEN]
-    I --> K[YELLOW]
-    I --> L[RED]
+    I --> J["GREEN"]
+    I --> K["YELLOW"]
+    I --> L["RED"]
 
-    J --> M[RECOMMENDED SPECIALIST]
+    J --> M["RECOMMENDED SPECIALIST"]
     K --> M
     L --> M
 
-    M --> N[DISPLAY RESULTS]
-    N --> O([END])
+    M --> N["DISPLAY RESULTS"]
+    N --> O(["END"])
 
     style H fill:#ffffff,stroke:#333333,color:#000000
     style J fill:#22c55e,stroke:#15803d,color:#ffffff
     style K fill:#eab308,stroke:#a16207,color:#000000
     style L fill:#ef4444,stroke:#b91c1c,color:#ffffff
+```
+
 
 
 ETHICAL CONSIDERATIONS
