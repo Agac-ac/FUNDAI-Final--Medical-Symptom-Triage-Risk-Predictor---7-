@@ -1,9 +1,15 @@
 FUNDAI FINAL PROJECT
+
 Group 7
+
+
 MEMBERS:
 AGAC-AC, VILLAROSA, LOPEZ
+
 DRAFT PROPOSAL
+
 Medical Symptom Triage & Risk Predictor
+
 1. Introduction
 Healthcare is an important part of everyday life. However, some people have difficulty determining how serious their symptoms are and what type of medical attention they need.
 
