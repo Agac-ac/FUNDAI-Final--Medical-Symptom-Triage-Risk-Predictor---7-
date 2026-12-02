@@ -107,49 +107,38 @@ At the end of the project, the group expects to develop a functional prototype t
 
 The system will demonstrate basic AI applications in healthcare while highlighting the importance of accuracy, fairness, privacy, and patient safety.
 
-          START
-            |
-            v
-    PATIENT INFORMATION
-            |
-            v
-INPUT SYMPTOMS AND VITAL SIGNS
-            |
-            v
-      DATA PROCESSING
-            |
-            v
-   +---------------------+
-   |   HYBRID AI SYSTEM  |
-   |                     |
-   | 1. Tabular          |
-   |    Classification   |
-   |                     |
-   | 2. Rule-Based       |
-   |    Expert System    |
-   +---------------------+
-            |
-            v
-      RISK EVALUATION
-            |
-            v
-   TRIAGE CLASSIFICATION
-            |
-    +-------+-------+
-    |       |       |
-    v       v       v
-  GREEN  YELLOW    RED
-    |       |       |
-    +-------+-------+
-            |
-            v
-  RECOMMENDED SPECIALIST
-            |
-            v
-     DISPLAY RESULTS
-            |
-            v
-           END
+        
+flowchart TD
+    A([START]) --> B[Patient Information]
+    B --> C[Input Symptoms and Vital Signs]
+    C --> D[Data Processing]
+
+    D --> E
+
+    subgraph HAI["HYBRID AI SYSTEM"]
+        E[Tabular Classification]
+        F[Rule-Based Expert System]
+        E --> F
+    end
+
+    F --> G[Risk Evaluation]
+    G --> H[Triage Classification]
+
+    H --> I[GREEN]
+    H --> J[YELLOW]
+    H --> K[RED]
+
+    I --> L[Recommended Specialist]
+    J --> L
+    K --> L
+
+    L --> M[Display Results]
+    M --> N([END])
+
+    style I fill:#22c55e,color:#fff
+    style J fill:#eab308,color:#000
+    style K fill:#ef4444,color:#fff
+
 ETHICAL CONSIDERATIONS
 Medical Symptom Triage & Risk Predictor – Group 7
 The Medical Symptom Triage & Risk Predictor involves health-related information, so ethical considerations must be prioritized throughout its development.
