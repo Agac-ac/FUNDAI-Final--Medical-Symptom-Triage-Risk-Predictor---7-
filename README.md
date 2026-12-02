@@ -108,36 +108,39 @@ At the end of the project, the group expects to develop a functional prototype t
 The system will demonstrate basic AI applications in healthcare while highlighting the importance of accuracy, fairness, privacy, and patient safety.
 
         
-flowchart TD
-    A([START]) --> B[Patient Information]
-    B --> C[Input Symptoms and Vital Signs]
-    C --> D[Data Processing]
 
+flowchart TD
+    A([START]) --> B[PATIENT INFORMATION]
+    B --> C[INPUT SYMPTOMS AND VITAL SIGNS]
+    C --> D[DATA PROCESSING]
     D --> E
 
-    subgraph HAI["HYBRID AI SYSTEM"]
-        E[Tabular Classification]
-        F[Rule-Based Expert System]
-        E --> F
+    subgraph H["HYBRID AI SYSTEM"]
+        direction TB
+        E["1. Tabular Classification"]
+        F["2. Rule-Based Expert System"]
+        E ~~~ F
     end
 
-    F --> G[Risk Evaluation]
-    G --> H[Triage Classification]
+    H --> G[RISK EVALUATION]
+    G --> I[TRIAGE CLASSIFICATION]
 
-    H --> I[GREEN]
-    H --> J[YELLOW]
-    H --> K[RED]
+    I --> J[GREEN]
+    I --> K[YELLOW]
+    I --> L[RED]
 
-    I --> L[Recommended Specialist]
-    J --> L
-    K --> L
+    J --> M[RECOMMENDED SPECIALIST]
+    K --> M
+    L --> M
 
-    L --> M[Display Results]
-    M --> N([END])
+    M --> N[DISPLAY RESULTS]
+    N --> O([END])
 
-    style I fill:#22c55e,color:#fff
-    style J fill:#eab308,color:#000
-    style K fill:#ef4444,color:#fff
+    style H fill:#ffffff,stroke:#333333,color:#000000
+    style J fill:#22c55e,stroke:#15803d,color:#ffffff
+    style K fill:#eab308,stroke:#a16207,color:#000000
+    style L fill:#ef4444,stroke:#b91c1c,color:#ffffff
+
 
 ETHICAL CONSIDERATIONS
 Medical Symptom Triage & Risk Predictor – Group 7
